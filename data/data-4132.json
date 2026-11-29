@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:15:10.655Z",
+  "updatedAt": "2026-11-29T18:27:25.228Z",
   "teams": [
     {
       "pos": 1,
@@ -22,47 +22,47 @@
     {
       "pos": 3,
       "name": "Kanalbyens IF",
-      "k": 5,
-      "v": 3,
+      "k": 6,
+      "v": 4,
       "t": 2,
-      "sets": "12-10",
-      "pts": 10
+      "sets": "15-12",
+      "pts": 13
     },
     {
       "pos": 4,
       "name": "Glostrup IC.2",
-      "k": 4,
+      "k": 5,
       "v": 3,
-      "t": 1,
-      "sets": "10-6",
-      "pts": 9
+      "t": 2,
+      "sets": "12-9",
+      "pts": 10
     },
     {
       "pos": 5,
-      "name": "VLI.4",
-      "k": 5,
+      "name": "Gentofte Volley.4",
+      "k": 6,
       "v": 2,
-      "t": 3,
-      "sets": "7-10",
-      "pts": 6
+      "t": 4,
+      "sets": "10-14",
+      "pts": 7
     },
     {
       "pos": 6,
+      "name": "VLI.4",
+      "k": 6,
+      "v": 2,
+      "t": 4,
+      "sets": "7-13",
+      "pts": 6
+    },
+    {
+      "pos": 7,
       "name": "Ishøj Volley.2",
       "k": 6,
       "v": 2,
       "t": 4,
       "sets": "9-15",
       "pts": 6
-    },
-    {
-      "pos": 7,
-      "name": "Gentofte Volley.4",
-      "k": 5,
-      "v": 1,
-      "t": 4,
-      "sets": "7-14",
-      "pts": 4
     },
     {
       "pos": 8,
@@ -293,7 +293,7 @@
       "away": "Gentofte Volley.4",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 77570,
@@ -303,7 +303,7 @@
       "away": "Kanalbyens IF",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": null
+      "score": "2-3"
     },
     {
       "matchId": 77587,

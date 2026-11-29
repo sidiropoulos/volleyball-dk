@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T23:15:10.983Z",
+  "updatedAt": "2026-11-29T18:27:25.451Z",
   "teams": [
     {
       "pos": 1,
       "name": "CBS Sport",
-      "k": 4,
-      "v": 4,
+      "k": 6,
+      "v": 6,
       "t": 0,
-      "sets": "8-0",
-      "pts": 8
+      "sets": "12-1",
+      "pts": 12
     },
     {
       "pos": 2,
@@ -22,11 +22,11 @@
     {
       "pos": 3,
       "name": "Farum-Holte",
-      "k": 4,
-      "v": 2,
-      "t": 2,
-      "sets": "5-4",
-      "pts": 4
+      "k": 6,
+      "v": 3,
+      "t": 3,
+      "sets": "8-7",
+      "pts": 6
     },
     {
       "pos": 4,
@@ -40,10 +40,10 @@
     {
       "pos": 5,
       "name": "DTU Volley",
-      "k": 4,
+      "k": 6,
       "v": 2,
-      "t": 2,
-      "sets": "4-4",
+      "t": 4,
+      "sets": "6-8",
       "pts": 4
     },
     {
@@ -67,11 +67,11 @@
     {
       "pos": 8,
       "name": "KSV",
-      "k": 4,
-      "v": 0,
-      "t": 4,
-      "sets": "1-8",
-      "pts": 0
+      "k": 6,
+      "v": 1,
+      "t": 5,
+      "sets": "3-11",
+      "pts": 2
     }
   ],
   "fixtures": [
@@ -243,7 +243,7 @@
       "away": "Farum-Holte",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": null
+      "score": "1-2"
     },
     {
       "matchId": 77861,
@@ -253,7 +253,7 @@
       "away": "DTU Volley",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": null
+      "score": "2-1"
     },
     {
       "matchId": 77864,
@@ -263,7 +263,7 @@
       "away": "KSV",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": null
+      "score": "1-2"
     },
     {
       "matchId": 77862,
@@ -273,7 +273,7 @@
       "away": "KSV",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": null
+      "score": "2-0"
     },
     {
       "matchId": 77866,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:15:08.888Z",
+  "updatedAt": "2026-11-29T18:27:24.001Z",
   "teams": [
     {
       "pos": 1,
@@ -13,14 +13,23 @@
     {
       "pos": 2,
       "name": "KSV.3",
-      "k": 7,
-      "v": 4,
+      "k": 8,
+      "v": 5,
       "t": 3,
-      "sets": "14-13",
-      "pts": 13
+      "sets": "17-13",
+      "pts": 16
     },
     {
       "pos": 3,
+      "name": "Enghave VK",
+      "k": 7,
+      "v": 4,
+      "t": 3,
+      "sets": "16-12",
+      "pts": 14
+    },
+    {
+      "pos": 4,
       "name": "Rosenlund Volley",
       "k": 5,
       "v": 4,
@@ -29,16 +38,16 @@
       "pts": 12
     },
     {
-      "pos": 4,
-      "name": "Enghave VK",
-      "k": 6,
+      "pos": 5,
+      "name": "VLI.2",
+      "k": 5,
       "v": 3,
-      "t": 3,
-      "sets": "13-10",
-      "pts": 11
+      "t": 2,
+      "sets": "12-8",
+      "pts": 10
     },
     {
-      "pos": 5,
+      "pos": 6,
       "name": "Frederiksberg Volley",
       "k": 7,
       "v": 3,
@@ -47,21 +56,12 @@
       "pts": 10
     },
     {
-      "pos": 6,
-      "name": "VLI.2",
-      "k": 4,
-      "v": 3,
-      "t": 1,
-      "sets": "10-5",
-      "pts": 9
-    },
-    {
       "pos": 7,
       "name": "Lyngby-Gladsaxe Volley.2",
-      "k": 5,
+      "k": 6,
       "v": 1,
-      "t": 4,
-      "sets": "7-13",
+      "t": 5,
+      "sets": "7-16",
       "pts": 3
     },
     {
@@ -352,7 +352,7 @@
       "away": "KSV.3",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 76177,
@@ -362,7 +362,7 @@
       "away": "Enghave VK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null
+      "score": "2-3"
     },
     {
       "matchId": 76180,
@@ -425,16 +425,6 @@
       "score": null
     },
     {
-      "matchId": 76193,
-      "date": "2027-01-09",
-      "time": "13:00",
-      "home": "Rosenlund Volley",
-      "away": "Brøndby VK Wildcard",
-      "venue": "Ny Rosenlundhal",
-      "mapsUrl": null,
-      "score": null
-    },
-    {
       "matchId": 76191,
       "date": "2027-01-10",
       "time": "15:30",
@@ -471,6 +461,16 @@
       "home": "Enghave VK",
       "away": "Lyngby-Gladsaxe Volley.2",
       "venue": "Bavnehøjhallen",
+      "mapsUrl": null,
+      "score": null
+    },
+    {
+      "matchId": 76193,
+      "date": "2027-01-21",
+      "time": "20:00",
+      "home": "Rosenlund Volley",
+      "away": "Brøndby VK Wildcard",
+      "venue": "Ny Rosenlundhal",
       "mapsUrl": null,
       "score": null
     },

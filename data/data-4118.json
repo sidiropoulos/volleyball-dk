@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T23:15:09.977Z",
+  "updatedAt": "2026-11-29T18:27:24.749Z",
   "teams": [
     {
       "pos": 1,
       "name": "VLI",
-      "k": 6,
-      "v": 5,
+      "k": 7,
+      "v": 6,
       "t": 1,
-      "sets": "17-7",
-      "pts": 16
+      "sets": "20-7",
+      "pts": 19
     },
     {
       "pos": 2,
@@ -21,6 +21,15 @@
     },
     {
       "pos": 3,
+      "name": "DTU Volley",
+      "k": 6,
+      "v": 5,
+      "t": 1,
+      "sets": "15-5",
+      "pts": 15
+    },
+    {
+      "pos": 4,
       "name": "Gentofte Volley.2",
       "k": 6,
       "v": 4,
@@ -29,30 +38,21 @@
       "pts": 13
     },
     {
-      "pos": 4,
-      "name": "KSV",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "14-10",
-      "pts": 13
-    },
-    {
       "pos": 5,
-      "name": "DTU Volley",
-      "k": 5,
+      "name": "KSV",
+      "k": 7,
       "v": 4,
-      "t": 1,
-      "sets": "12-5",
-      "pts": 12
+      "t": 3,
+      "sets": "14-13",
+      "pts": 13
     },
     {
       "pos": 6,
       "name": "RS Rødovre",
-      "k": 6,
+      "k": 7,
       "v": 3,
-      "t": 3,
-      "sets": "11-10",
+      "t": 4,
+      "sets": "11-13",
       "pts": 9
     },
     {
@@ -391,7 +391,7 @@
       "away": "VLI",
       "venue": "Rødovrehallen",
       "mapsUrl": null,
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 75338,
@@ -401,7 +401,7 @@
       "away": "DTU Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 75359,
