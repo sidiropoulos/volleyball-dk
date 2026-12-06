@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:35:33.795Z",
+  "updatedAt": "2026-12-06T18:27:59.869Z",
   "teams": [
     {
       "pos": 1,
@@ -12,30 +12,30 @@
     },
     {
       "pos": 2,
+      "name": "VLI.3",
+      "k": 7,
+      "v": 5,
+      "t": 2,
+      "sets": "17-8",
+      "pts": 16
+    },
+    {
+      "pos": 3,
+      "name": "VK Vestsjælland",
+      "k": 7,
+      "v": 5,
+      "t": 2,
+      "sets": "18-12",
+      "pts": 16
+    },
+    {
+      "pos": 4,
       "name": "KSV.4",
       "k": 7,
       "v": 5,
       "t": 2,
       "sets": "15-11",
       "pts": 15
-    },
-    {
-      "pos": 3,
-      "name": "VLI.3",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "14-8",
-      "pts": 13
-    },
-    {
-      "pos": 4,
-      "name": "VK Vestsjælland",
-      "k": 6,
-      "v": 4,
-      "t": 2,
-      "sets": "15-10",
-      "pts": 13
     },
     {
       "pos": 5,
@@ -49,10 +49,10 @@
     {
       "pos": 6,
       "name": "Tårnfalkene",
-      "k": 5,
+      "k": 6,
       "v": 2,
-      "t": 3,
-      "sets": "10-12",
+      "t": 4,
+      "sets": "10-15",
       "pts": 7
     },
     {
@@ -76,11 +76,11 @@
     {
       "pos": 9,
       "name": "Roskilde VK",
-      "k": 7,
+      "k": 8,
       "v": 1,
-      "t": 6,
-      "sets": "3-20",
-      "pts": 3
+      "t": 7,
+      "sets": "5-23",
+      "pts": 4
     }
   ],
   "fixtures": [
@@ -382,7 +382,7 @@
       "away": "Tårnfalkene",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null
+      "score": "3-0"
     },
     {
       "matchId": 76617,
@@ -392,7 +392,7 @@
       "away": "Roskilde VK",
       "venue": "Korsørhallen",
       "mapsUrl": null,
-      "score": null
+      "score": "3-2"
     },
     {
       "matchId": 76628,
