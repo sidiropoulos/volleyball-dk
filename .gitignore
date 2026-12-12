@@ -1,6 +1,11 @@
 node_modules/
 
-# The coaching tool is private: it is run locally and never published (the repo and its Pages site are public).
+# The coaching tools are private. They live in coach/, which is its own private repository cloned into
+# this folder, and are never published (this repo and its Pages site are public).
+coach/
+CLAUDE.md
+
+# Guards: the same files at their old locations, in case one is ever recreated here.
 rotations.html
 rotations-page.js
 lib/
@@ -8,4 +13,3 @@ test/
 docs/
 data/sheets-*.json
 data/setters.json
-CLAUDE.md

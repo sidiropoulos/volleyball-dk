@@ -1,5 +1,5 @@
 // Page logic for index.html: league table, results and fixtures.
-import { MY, SEASON, leagueById, L, state, esc, logoImg, mountChrome, leaguePicker, footer, longDate, shortDate, today, hasAnalysis, whenAnalysisKnown, S, tabbar } from './assets/common.js';
+import { MY, SEASON, leagueById, L, state, esc, logoImg, mountChrome, leaguePicker, footer, longDate, shortDate, today, hasAnalysis, whenAnalysisKnown, ANALYSIS, S, tabbar } from './assets/common.js';
 
 const PREVIEW = 6; // matches shown in each list before "show all"
 
@@ -91,7 +91,7 @@ function render() {
     { id: 'sec-table', label: L('Stilling', 'Table') },
     ...(played().length ? [{ id: 'sec-results', label: L('Resultater', 'Results') }] : []),
     { id: 'sec-fixtures', label: L('Kampe', 'Fixtures') },
-    ...(hasAnalysis() ? [{ href: `rotations.html#l=${leagueId}${team ? '&t=' + encodeURIComponent(team) : ''}`, label: L('Analyse', 'Analysis') }] : []),
+    ...(hasAnalysis() ? [{ href: `${ANALYSIS}#l=${leagueId}${team ? '&t=' + encodeURIComponent(team) : ''}`, label: L('Analyse', 'Analysis') }] : []),
   ]);
   writeHash();
   footer(document.getElementById('footer'), leagueId, data.updatedAt);
@@ -177,7 +177,7 @@ function teamHtml() {
     <div class="team-panel">
       <div class="team-head">${logoImg(team, 'lg')}
         <div><h3>${esc(team)}</h3><p>${L('Nr.', 'No.')} ${t.pos} · ${t.pts} ${L('point', 'points')} · ${t.k} ${L('kampe', 'matches')}</p></div>
-        <div class="acts">${hasAnalysis() ? `<a class="go" href="rotations.html#l=${leagueId}&t=${encodeURIComponent(team)}">${L('Analyse', 'Analysis')} →</a>` : ''}<button class="go ghost" id="clear-team">${L('Vis alle hold', 'Show all teams')}</button></div>
+        <div class="acts">${hasAnalysis() ? `<a class="go" href="${ANALYSIS}#l=${leagueId}&t=${encodeURIComponent(team)}">${L('Analyse', 'Analysis')} →</a>` : ''}<button class="go ghost" id="clear-team">${L('Vis alle hold', 'Show all teams')}</button></div>
       </div>
       ${rec.length ? `<div class="splits">
         ${split(wl(rec.filter(r => r.home)), L('Hjemme V–T', 'Home W–L'))}
@@ -211,7 +211,7 @@ function matchLinks(f, s) {
   const maps = f.mapsUrl || `https://maps.google.com/maps?q=${encodeURIComponent(f.venue || '')}`;
   const links = [];
   if (f.venue) links.push(`<a href="${esc(maps)}" target="_blank" rel="noopener">${esc(f.venue)}</a>`);
-  if (s && f.sets && hasAnalysis()) links.push(`<a href="rotations.html#l=${leagueId}&t=${encodeURIComponent(team && involves(f, team) ? team : f.home)}&m=${f.matchId}">${L('Sætforløb', 'Set flow')} →</a>`);
+  if (s && f.sets && hasAnalysis()) links.push(`<a href="${ANALYSIS}#l=${leagueId}&t=${encodeURIComponent(team && involves(f, team) ? team : f.home)}&m=${f.matchId}">${L('Sætforløb', 'Set flow')} →</a>`);
   else if (!s && f.matchId && f.date <= today()) links.push(`<a href="https://kampskema.volleyball.dk/Tablet?matchId=${encodeURIComponent(f.matchId)}&sideSwitch=False" target="_blank" rel="noopener">${L('Livescore', 'Live score')} ↗</a>`);
   return links.join('<span>·</span>');
 }

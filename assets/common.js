@@ -19,6 +19,9 @@ export const LEAGUES = [
   { id: 4136, group: 'mix',   tab: 'Mix 1',  name: { da: 'Mix 1', en: 'Mix 1' }, region: { da: 'Sjælland', en: 'Sjælland' } },
   { id: 4137, group: 'mix',   tab: 'Mix 2',  name: { da: 'Mix 2', en: 'Mix 2' }, region: { da: 'Sjælland', en: 'Sjælland' } },
 ];
+// The private coach tools live one folder down (coach/); ROOT leads back to the site root from either place.
+export const ROOT = /\/coach\//.test(location.pathname) ? '../' : '';
+export const ANALYSIS = `${ROOT}coach/rotations.html`;
 export const leagueById = id => LEAGUES.find(l => l.id === id);
 
 const LOGOS = {
@@ -35,7 +38,7 @@ const LOGOS = {
 /** Logo path for a team; "KSV.3" and "Farum VK 2" reuse the club's logo. */
 export function logoFor(name) {
   const hit = LOGOS[name] || LOGOS[name.replace(/\.\d+$/, '').trim()] || LOGOS[name.replace(/\s+\d+$/, '').trim()];
-  return hit ? `logos/${hit}` : null;
+  return hit ? `${ROOT}logos/${hit}` : null;
 }
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export function logoImg(name, cls = '') {
@@ -74,12 +77,12 @@ function applyTheme() {
 applyTheme(); // before first paint
 
 /**
- * The analysis page is a private tool that is not published. Links to it only appear where it exists
+ * The analysis page is a private tool that is not published (it lives in coach/, a separate private repo). Links to it only appear where it exists
  * (a local copy); the answer is remembered for the session so the link does not flicker in.
  */
 let analysis = sessionStorage.getItem('analysis');
 const analysisCheck = analysis != null ? Promise.resolve(analysis === '1')
-  : fetch('rotations.html', { method: 'HEAD' }).then(r => r.ok, () => false).then(ok => { analysis = ok ? '1' : '0'; sessionStorage.setItem('analysis', analysis); return ok; });
+  : fetch(ANALYSIS, { method: 'HEAD' }).then(r => r.ok, () => false).then(ok => { analysis = ok ? '1' : '0'; sessionStorage.setItem('analysis', analysis); return ok; });
 export const hasAnalysis = () => analysis === '1';
 export const whenAnalysisKnown = fn => analysisCheck.then(fn);
 
@@ -92,8 +95,8 @@ export function mountChrome({ page, extraTools = '', onLang }) {
   const draw = () => {
     document.documentElement.lang = state.lang;
     bar.innerHTML = `<nav aria-label="${L('Sider', 'Pages')}">
-        <a href="index.html"${page === 'standings' ? ' aria-current="page"' : ''}>${L('Stilling', 'Standings')}</a>
-        ${hasAnalysis() || page === 'analysis' ? `<a href="rotations.html"${page === 'analysis' ? ' aria-current="page"' : ''}>${L('Analyse', 'Analysis')}</a>` : ''}
+        <a href="${ROOT}index.html"${page === 'standings' ? ' aria-current="page"' : ''}>${L('Stilling', 'Standings')}</a>
+        ${hasAnalysis() || page === 'analysis' ? `<a href="${ANALYSIS}"${page === 'analysis' ? ' aria-current="page"' : ''}>${L('Analyse', 'Analysis')}</a>` : ''}
       </nav>
       <div class="tools">${extraTools}
         ${skinLocked ? '' : `<button class="tool" id="theme-toggle" title="${L('Skift udseende', 'Switch look')}">${S('Clean', 'Arcade')}</button>`}

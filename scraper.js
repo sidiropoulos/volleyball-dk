@@ -9,15 +9,15 @@ const PULJE_IDS = [4128, 4125, 4133, 4139, 4118, 4130, 4132, 4136, 4137];
 const BASE = 'https://resultater.volleyball.dk/tms/Turneringer-og-resultater';
 const SHEET_URL = 'https://api.volleyball.dk/api/pdf/scorecard/?matchID=';
 
-// Scoresheets (Kampskema) are only fetched once per match and then cached in data/sheets-*.json.
+// Scoresheets (Kampskema) are only fetched once per match and then cached in coach/data/sheets-*.json.
 // Matches that have no usable sheet yet are retried for this many days after they were played;
 // pass --all-sheets to retry everything (e.g. after improving the parser).
 const SHEET_RETRY_DAYS = 14;
 const SHEET_DELAY_MS = 300;
 const ALL_SHEETS = process.argv.includes('--all-sheets');
-// The scoresheet step feeds the private coaching tool (rotations.html) and only runs when asked for:
-// `npm run scrape:sheets`. The public site and its scheduled refresh never run it, and lib/ and
-// data/sheets-*.json are not published, so that code is loaded on demand.
+// The scoresheet step feeds the private coaching tool (coach/, a separate private repo) and only runs when asked for:
+// `npm run scrape:sheets`. The public site and its scheduled refresh never run it, and coach/ is
+// not published, so that code is loaded on demand.
 const SHEETS = ALL_SHEETS || process.argv.includes('--sheets');
 
 const VENUE_ADDRESSES = {
@@ -189,9 +189,9 @@ async function fetchOk(url) {
 }
 
 async function scrapeSheets(puljeId, fixtures) {
-  const { parseScoresheet, toStored } = await import('./lib/scoresheet.js');
-  const { extractEventRows, parseEventLog, mergeEventLog } = await import('./lib/eventlog.js');
-  const file = `data/sheets-${puljeId}.json`;
+  const { parseScoresheet, toStored } = await import('./coach/lib/scoresheet.js');
+  const { extractEventRows, parseEventLog, mergeEventLog } = await import('./coach/lib/eventlog.js');
+  const file = `coach/data/sheets-${puljeId}.json`;
   const store = existsSync(file)
     ? JSON.parse(readFileSync(file, 'utf8'))
     : { updatedAt: null, backfilled: false, matches: {} };
@@ -281,7 +281,7 @@ async function scrapeLeague(puljeId) {
 
 /** Fills `sets` on played fixtures from the local scoresheet store, if there is one. Returns true if anything changed. */
 function addSetScores(puljeId, fixtures) {
-  const file = `data/sheets-${puljeId}.json`;
+  const file = `coach/data/sheets-${puljeId}.json`;
   if (!existsSync(file)) return false;
   const { matches } = JSON.parse(readFileSync(file, 'utf8'));
   let changed = false;
