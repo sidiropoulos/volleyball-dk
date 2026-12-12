@@ -2,9 +2,11 @@ name: Refresh volleyball data
 
 on:
   schedule:
-    - cron: "0,30 10-19 * * 0,6"
-    - cron: "0 20 * * 0,6"
-    - cron: "0 17-23,0 * * 1-5"
+    # Times are UTC (Denmark is UTC+1 in winter, UTC+2 in summer). Minutes avoid :00 and :30,
+    # when GitHub is busiest and most likely to delay or drop scheduled runs.
+    - cron: "7-59/10 8-20 * * 0,6"    # weekends: every 10 minutes through the match day
+    - cron: "7-59/15 16-21 * * 1-5"   # weekday evenings: every 15 minutes
+    - cron: "17 5 * * *"              # once every morning
   workflow_dispatch:
 
 jobs:
