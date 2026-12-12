@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:28:00.374Z",
+  "updatedAt": "2026-12-09T01:47:00.826Z",
   "teams": [
     {
       "pos": 1,
@@ -101,7 +101,8 @@
       "away": "Enghave VK",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-16 25-22 25-23"
     },
     {
       "matchId": 75329,
@@ -111,7 +112,8 @@
       "away": "RS Rødovre",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "22-25 24-26 24-26"
     },
     {
       "matchId": 75332,
@@ -121,7 +123,8 @@
       "away": "Team Køge",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-13 25-20 25-12"
     },
     {
       "matchId": 75331,
@@ -131,7 +134,8 @@
       "away": "VLI",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "19-25 17-25 25-16 25-20 15-11"
     },
     {
       "matchId": 75337,
@@ -141,7 +145,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Spar Nord Arena",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "22-25 18-25 20-25"
     },
     {
       "matchId": 75336,
@@ -151,7 +156,8 @@
       "away": "Amager Volley.2",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "12-25 25-19 25-22 25-23"
     },
     {
       "matchId": 75335,
@@ -161,7 +167,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "13-25 17-25 21-25"
     },
     {
       "matchId": 75342,
@@ -171,7 +178,8 @@
       "away": "Enghave VK",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-17 25-20 25-15"
     },
     {
       "matchId": 75341,
@@ -181,7 +189,8 @@
       "away": "RS Rødovre",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-9 25-18 25-19"
     },
     {
       "matchId": 75339,
@@ -191,7 +200,8 @@
       "away": "Team Køge",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "27-29 24-26 25-18 18-25"
     },
     {
       "matchId": 75343,
@@ -201,7 +211,8 @@
       "away": "VLI",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "16-25 25-18 26-24 23-25 11-15"
     },
     {
       "matchId": 75340,
@@ -211,7 +222,8 @@
       "away": "KSV",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "24-26 14-25 13-25"
     },
     {
       "matchId": 75333,
@@ -221,7 +233,8 @@
       "away": "KSV",
       "venue": "Gentoftehallen",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "16-25 23-25 25-23 25-17 15-12"
     },
     {
       "matchId": 75345,
@@ -231,7 +244,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Bülowsvejhallen",
       "mapsUrl": "https://maps.google.com/maps?q=B%C3%BClowsvej%2034%2C%201870%20Frederiksberg%20C",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-14 25-17 25-17"
     },
     {
       "matchId": 75344,
@@ -241,7 +255,8 @@
       "away": "Amager Volley.2",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "11-25 20-25 20-25"
     },
     {
       "matchId": 75348,
@@ -251,7 +266,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "21-25 17-25 19-25"
     },
     {
       "matchId": 75346,
@@ -261,7 +277,8 @@
       "away": "DTU Volley",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-19 25-21 26-24"
     },
     {
       "matchId": 75347,
@@ -271,7 +288,8 @@
       "away": "RS Rødovre",
       "venue": "Spar Nord Arena",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "20-25 25-18 18-25 20-25"
     },
     {
       "matchId": 75352,
@@ -281,7 +299,8 @@
       "away": "Team Køge",
       "venue": "Bülowsvejhallen",
       "mapsUrl": "https://maps.google.com/maps?q=B%C3%BClowsvej%2034%2C%201870%20Frederiksberg%20C",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-23 25-22 25-15"
     },
     {
       "matchId": 75349,
@@ -291,7 +310,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "14-25 16-25 20-25"
     },
     {
       "matchId": 75350,
@@ -301,7 +321,8 @@
       "away": "DTU Volley",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "16-25 25-23 19-25 20-25"
     },
     {
       "matchId": 75351,
@@ -311,7 +332,8 @@
       "away": "Enghave VK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-20 25-14 25-22"
     },
     {
       "matchId": 75334,
@@ -321,7 +343,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Rødovrehallen",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-19 25-23 25-23"
     },
     {
       "matchId": 75356,
@@ -331,7 +354,8 @@
       "away": "RS Rødovre",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-15 23-25 25-19 25-21"
     },
     {
       "matchId": 75373,
@@ -341,7 +365,8 @@
       "away": "Team Køge",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-15 25-18 20-25 23-25 15-11"
     },
     {
       "matchId": 75357,
@@ -351,7 +376,8 @@
       "away": "VLI",
       "venue": "Spar Nord Arena",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "17-25 26-24 16-25 13-25"
     },
     {
       "matchId": 75358,
@@ -361,7 +387,8 @@
       "away": "Enghave VK",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-14 25-16 20-25 25-23"
     },
     {
       "matchId": 75354,
@@ -371,7 +398,8 @@
       "away": "Amager Volley.2",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "23-25 25-14 28-30 23-25"
     },
     {
       "matchId": 75353,
@@ -381,7 +409,8 @@
       "away": "KSV",
       "venue": "Rødovrehallen",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "25-27 16-25 25-21 15-25"
     },
     {
       "matchId": 75360,
@@ -391,7 +420,8 @@
       "away": "VLI",
       "venue": "Rødovrehallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "22-25 14-25 23-25"
     },
     {
       "matchId": 75338,
@@ -401,7 +431,8 @@
       "away": "DTU Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "16-25 21-25 16-25"
     },
     {
       "matchId": 75359,
@@ -411,7 +442,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-23 26-24 18-25 24-26 15-9"
     },
     {
       "matchId": 75362,
@@ -421,7 +453,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Spar Nord Arena",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "26-24 25-18 25-14"
     },
     {
       "matchId": 75361,
@@ -431,7 +464,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "17-25 9-25 19-25"
     },
     {
       "matchId": 75366,

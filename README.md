@@ -18,22 +18,20 @@ A fast, modern web viewer for Danish volleyball league standings and schedules, 
 
 ## Features
 
-- **Multi-league navigation** — grouped by Women / Men / Mix with a horizontally scrollable sub-tab bar, optimised for mobile
-- **Standings table** — position, wins, losses, set ratio, and points for every team
-- **Full schedule** — all fixtures for the season, grouped by date
-- **Month filter** — quickly jump to a specific month
-- **Team filter** — click any team in the standings to filter the schedule to their fixtures only
-- **Venue links** — each match venue links to Google Maps
-- **Team logos** — logos for all clubs, with automatic suffix matching (e.g. "KSV.3" reuses the KSV logo)
-- **Dark / Light mode** — toggle with the sun/moon button, persisted in `localStorage`
-- **Danish / English** — language toggle in the header, persisted in `localStorage`
-- **Last league memory** — the site remembers which league you were viewing
+- **League table** — position, played, won, lost, sets, set ratio, form over the last five matches, next opponent and points
+- **Team panel** — tap a team for its home/away record, clean wins, deciding-set record and current streak; results and fixtures filter to that team
+- **Results with set scores** and **fixtures** with venue links, grouped by date
+- **The league in numbers** — home wins, clean results, deciding sets
+- **Danish / English**, **light / dark**, and the selected league and team kept in the URL so a link opens the same view
+- Team logos, with automatic suffix matching (e.g. "KSV.3" reuses the KSV logo)
+
+The styles are in `assets/site.css`, with the Fuji Reala 100 palette used on sidiropoulos.github.io.
 
 ## Getting started
 
 ### Prerequisites
 
-- Node.js 18 or later (for the scraper)
+- Node.js 22.13 or later (for the scraper; the PDF parser needs it)
 
 ### Install dependencies
 
@@ -66,11 +64,15 @@ Alternatively, open `index.html` directly in a browser — note that `fetch()` c
 ## Project structure
 
 ```
-├── index.html          # Single-page app — all HTML, CSS, and JS
+├── index.html          # League page (markup)
+├── standings-page.js   # …its rendering code
+├── assets/
+│   ├── site.css        # shared styles (Reala palette, light and dark)
+│   └── common.js       # leagues, logos, language, theme, top bar, footer
 ├── scraper.js          # Node.js scraper (cheerio) — writes data/*.json
 ├── package.json
 ├── logos/              # Team logo images
-└── data/               # Generated data files (one per league)
+└── data/               # Generated: data-<id>.json (standings, fixtures, set scores)
 ```
 
 ## Keeping data up to date

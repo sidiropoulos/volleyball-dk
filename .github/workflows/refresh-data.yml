@@ -32,7 +32,8 @@ jobs:
       - name: Check for data changes
         id: data_changed
         run: |
-          if git diff --quiet -I '"updatedAt":' -- data/data-*.json; then
+          git add --intent-to-add data/sheets-*.json 2>/dev/null || true
+          if git diff --quiet -I '"updatedAt":' -- data/data-*.json data/sheets-*.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"

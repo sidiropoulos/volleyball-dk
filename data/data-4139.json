@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:28:00.114Z",
+  "updatedAt": "2026-12-09T01:46:43.300Z",
   "teams": [
     {
       "pos": 1,
@@ -92,7 +92,8 @@
       "away": "Hvidovre VK.3",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "26-28 25-27 25-23 25-15 13-15"
     },
     {
       "matchId": 77651,
@@ -112,7 +113,8 @@
       "away": "KSV.5",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "20-25 16-25 24-26"
     },
     {
       "matchId": 77669,
@@ -122,7 +124,8 @@
       "away": "Hvidovre VK.3",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "14-25 12-25 18-25"
     },
     {
       "matchId": 77691,
@@ -132,7 +135,8 @@
       "away": "Kanalbyens IF",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "20-25 15-25 24-26"
     },
     {
       "matchId": 77720,
@@ -142,7 +146,8 @@
       "away": "Aarby Volley",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "20-25 17-25 25-20 25-23 4-15"
     },
     {
       "matchId": 77674,
@@ -152,7 +157,8 @@
       "away": "VLI.4",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-23 18-25 25-16 25-21"
     },
     {
       "matchId": 77656,
@@ -162,7 +168,8 @@
       "away": "Aarby Volley",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-14 25-15 25-16"
     },
     {
       "matchId": 77699,
@@ -172,7 +179,8 @@
       "away": "Hvidovre VK.3",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "24-26 13-25 15-25"
     },
     {
       "matchId": 77666,
@@ -192,7 +200,8 @@
       "away": "Farum VK.3",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "23-25 15-25 25-21 19-25"
     },
     {
       "matchId": 77685,
@@ -202,7 +211,8 @@
       "away": "VLI.4",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-18 25-23 25-17"
     },
     {
       "matchId": 77708,
@@ -212,7 +222,8 @@
       "away": "Hvidovre VK.3",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "6-25 25-22 20-25 27-25 7-15"
     },
     {
       "matchId": 77731,
@@ -222,7 +233,8 @@
       "away": "Farum VK.3",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "23-25 25-15 19-25 21-25"
     },
     {
       "matchId": 77707,
@@ -232,7 +244,8 @@
       "away": "KSV.5",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "17-25 25-12 25-18 25-16"
     },
     {
       "matchId": 77721,
@@ -242,7 +255,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-18 18-25 18-25 25-16 15-9"
     },
     {
       "matchId": 77692,
@@ -252,7 +266,8 @@
       "away": "Glostrup IC.2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-21 20-25 25-20 25-11"
     },
     {
       "matchId": 77700,
@@ -272,7 +287,8 @@
       "away": "Frederiksberg Volley.4",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-9 25-20 25-17"
     },
     {
       "matchId": 77671,
@@ -282,7 +298,8 @@
       "away": "VLI.4",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-15 23-25 25-15 25-11"
     },
     {
       "matchId": 77672,
@@ -292,7 +309,8 @@
       "away": "Aarby Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "20-25 25-16 25-21 23-25 10-15"
     },
     {
       "matchId": 77697,
@@ -302,7 +320,8 @@
       "away": "KSV.5",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-15 25-10 25-18"
     },
     {
       "matchId": 77681,
@@ -322,7 +341,8 @@
       "away": "VLI.4",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "29-27 18-25 25-22 23-25 17-15"
     },
     {
       "matchId": 77693,
@@ -332,7 +352,8 @@
       "away": "Farum VK.3",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "26-24 22-25 25-14 25-17"
     },
     {
       "matchId": 77661,
@@ -342,7 +363,8 @@
       "away": "Farum VK.3",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "24-26 25-14 20-25 25-20 10-15"
     },
     {
       "matchId": 77659,
@@ -352,7 +374,8 @@
       "away": "Hvidovre VK.3",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "9-25 14-25 8-25"
     },
     {
       "matchId": 77660,
@@ -362,7 +385,8 @@
       "away": "Kanalbyens IF",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "9-25 17-25 13-25"
     },
     {
       "matchId": 77715,
@@ -372,7 +396,8 @@
       "away": "Kanalbyens IF",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "20-25 25-16 16-25 24-26"
     },
     {
       "matchId": 77684,
@@ -382,7 +407,8 @@
       "away": "Glostrup IC.2",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "28-26 25-16 25-12"
     },
     {
       "matchId": 77710,
@@ -392,7 +418,8 @@
       "away": "VLI.4",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-14 25-11 25-20"
     },
     {
       "matchId": 77644,

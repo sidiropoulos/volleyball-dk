@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:28:00.620Z",
+  "updatedAt": "2026-12-09T01:47:01.003Z",
   "teams": [
     {
       "pos": 1,
@@ -92,7 +92,8 @@
       "away": "Hillerød G&I",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "17-25 25-9 25-9 25-20"
     },
     {
       "matchId": 77438,
@@ -102,7 +103,8 @@
       "away": "Farum-Holte.2",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "18-25 25-20 25-23 19-25 15-13"
     },
     {
       "matchId": 77425,
@@ -122,7 +124,8 @@
       "away": "B1960",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "13-25 25-20 25-22 25-17"
     },
     {
       "matchId": 77391,
@@ -132,7 +135,8 @@
       "away": "B1960",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "15-25 19-25 21-25"
     },
     {
       "matchId": 77435,
@@ -142,7 +146,8 @@
       "away": "Gentofte Volley.3",
       "venue": "Kobberbakkeskolen, afd. Sydby",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "26-28 22-25 14-25"
     },
     {
       "matchId": 77453,
@@ -172,7 +177,8 @@
       "away": "Amager Volley.3",
       "venue": "Kobberbakkeskolen, afd. Sydby",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "12-25 12-25 15-25"
     },
     {
       "matchId": 77432,
@@ -182,7 +188,8 @@
       "away": "Gentofte Volley.3",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "22-25 22-25 23-25"
     },
     {
       "matchId": 77411,
@@ -192,7 +199,8 @@
       "away": "KSV.2",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-23 18-25 25-21 23-25 16-18"
     },
     {
       "matchId": 77399,
@@ -212,7 +220,8 @@
       "away": "Grøndal EV",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-21 25-14 23-25 26-24"
     },
     {
       "matchId": 77433,
@@ -222,7 +231,8 @@
       "away": "Aarby Volley",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "21-25 25-19 25-16 21-25 15-10"
     },
     {
       "matchId": 77396,
@@ -232,7 +242,8 @@
       "away": "KSV.2",
       "venue": "Sophienborgskolen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "15-25 14-25 18-25"
     },
     {
       "matchId": 77398,
@@ -242,7 +253,8 @@
       "away": "Amager Volley.3",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "19-25 25-21 23-25 26-24 8-15"
     },
     {
       "matchId": 77445,
@@ -252,7 +264,8 @@
       "away": "B1960",
       "venue": "Kobberbakkeskolen, afd. Sydby",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "23-25 25-17 20-25 25-18 15-12"
     },
     {
       "matchId": 77383,
@@ -272,7 +285,8 @@
       "away": "Hillerød G&I",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-20 26-24 25-15"
     },
     {
       "matchId": 77448,
@@ -282,7 +296,8 @@
       "away": "VK Næstved",
       "venue": "Sophienborgskolen",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "18-25 16-25 25-21 15-25"
     },
     {
       "matchId": 77461,
@@ -292,7 +307,8 @@
       "away": "B1960",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "19-25 25-20 25-22 25-22"
     },
     {
       "matchId": 77401,
@@ -302,7 +318,8 @@
       "away": "Grøndal EV",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-22 24-26 25-19 22-25 12-15"
     },
     {
       "matchId": 77459,
@@ -312,7 +329,8 @@
       "away": "Hillerød G&I",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-12 25-20 25-20"
     },
     {
       "matchId": 77421,
@@ -322,7 +340,8 @@
       "away": "VK Næstved",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "23-25 21-25 18-25"
     },
     {
       "matchId": 77395,
@@ -332,7 +351,8 @@
       "away": "Aarby Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "30-28 25-16 25-17"
     },
     {
       "matchId": 77378,
@@ -342,7 +362,8 @@
       "away": "Farum-Holte.2",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-20 31-29 25-27 14-25 15-17"
     },
     {
       "matchId": 77373,
@@ -352,7 +373,8 @@
       "away": "B1960",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "22-25 19-25 19-25"
     },
     {
       "matchId": 77405,
@@ -362,7 +384,8 @@
       "away": "Gentofte Volley.3",
       "venue": "Aarby Fritidscenter",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "18-25 27-25 25-18 25-18"
     },
     {
       "matchId": 77454,
@@ -372,7 +395,8 @@
       "away": "Farum-Holte.2",
       "venue": "Kobberbakkeskolen, afd. Sydby",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-15 25-18 29-27"
     },
     {
       "matchId": 77420,
@@ -382,7 +406,8 @@
       "away": "Hillerød G&I",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "23-25 25-17 25-17 20-25 16-18"
     },
     {
       "matchId": 77386,
