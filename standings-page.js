@@ -120,13 +120,13 @@ function standingsHtml() {
   const done = played().length, total = data.fixtures.length;
   return `<section id="sec-table">
     <header class="ghead"><h2>${L('Stilling', 'Standings')}</h2><p>${started ? `${done} ${L('af', 'of')} ${total} ${L('kampe spillet', 'matches played')}` : L('Sæsonen er ikke begyndt endnu', 'The season has not started yet')}</p></header>
-    <div class="tbl-wrap"><table class="league"><thead><tr>
+    <div class="card"><div class="tbl-wrap"><table class="league"><thead><tr>
       <th class="l">#</th><th class="l">${L('Hold', 'Team')}</th>
       <th title="${L('Kampe', 'Played')}">${L('K', 'P')}</th><th title="${L('Vundet', 'Won')}">${L('V', 'W')}</th><th title="${L('Tabt', 'Lost')}">${L('T', 'L')}</th>
       <th class="hide-xs">${L('Sæt', 'Sets')}</th><th class="hide-sm" title="${L('Vundne sæt pr. tabt sæt', 'Sets won per set lost')}">${L('Kvot.', 'Ratio')}</th>
       <th class="c">${L('Form', 'Form')}</th><th class="l hide-sm">${L('Næste', 'Next')}</th><th>${L('Point', 'Pts')}</th>
     </tr></thead><tbody>${rows}</tbody></table></div>
-    <div class="tablekey"><span><span class="form"><i class="w">${L('V', 'W')}</i><i class="l">${L('T', 'L')}</i></span>${L('seneste fem kampe, nyeste til højre', 'last five matches, newest on the right')}</span><span class="hide-sm">${L('H hjemme · U ude', 'H home · A away')}</span></div>
+    <div class="tablekey"><span><span class="form"><i class="w">${L('V', 'W')}</i><i class="l">${L('T', 'L')}</i></span>${L('seneste fem kampe, nyeste til højre', 'last five matches, newest on the right')}</span><span class="hide-sm">${L('H hjemme · U ude', 'H home · A away')}</span></div></div>
   </section>`;
 }
 

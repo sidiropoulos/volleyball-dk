@@ -25,7 +25,7 @@ A fast, modern web viewer for Danish volleyball league standings and schedules, 
 - **Danish / English**, **light / dark**, and the selected league and team kept in the URL so a link opens the same view
 - Team logos, with automatic suffix matching (e.g. "KSV.3" reuses the KSV logo)
 
-The styles are in `assets/site.css`, with the Fuji Reala 100 palette used on sidiropoulos.github.io.
+The styles are in `assets/site.css`: a phone-first sports-app look with white cards, one orange accent and green/red form marks, in light and dark.
 
 ## Getting started
 
@@ -67,7 +67,7 @@ Alternatively, open `index.html` directly in a browser — note that `fetch()` c
 ├── index.html          # League page (markup)
 ├── standings-page.js   # …its rendering code
 ├── assets/
-│   ├── site.css        # shared styles (Reala palette, light and dark)
+│   ├── site.css        # shared styles (light and dark)
 │   └── common.js       # leagues, logos, language, theme, top bar, footer
 ├── scraper.js          # Node.js scraper (cheerio) — writes data/*.json
 ├── package.json

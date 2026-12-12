@@ -120,8 +120,7 @@ export function leaguePicker(el, leagueId, onPick) {
 
 export function footer(el, leagueId, updatedAt, extra = '') {
   const when = updatedAt ? new Date(updatedAt).toLocaleString(state.lang === 'da' ? 'da-DK' : 'en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : null;
-  el.innerHTML = `<span>${L('Data fra', 'Data from')} <a href="https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Pulje-Stilling.aspx?PuljeId=${leagueId}" target="_blank" rel="noopener">resultater.volleyball.dk</a>${when ? ` · ${L('opdateret', 'updated')} ${when}` : ''}${extra}</span>
-    <span class="strip" aria-hidden="true"><i class="c-sage"></i><i class="c-aegean"></i><i class="c-peach"></i><i class="c-straw"></i><i class="c-lilac"></i></span>`;
+  el.innerHTML = `<span>${L('Data fra', 'Data from')} <a href="https://resultater.volleyball.dk/tms/Turneringer-og-resultater/Pulje-Stilling.aspx?PuljeId=${leagueId}" target="_blank" rel="noopener">resultater.volleyball.dk</a>${when ? ` · ${L('opdateret', 'updated')} ${when}` : ''}${extra}</span>`;
 }
 
 export function toast(msg) {
