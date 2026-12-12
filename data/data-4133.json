@@ -92,7 +92,8 @@
       "away": "Hillerød G&I",
       "venue": "Nordregårdskolen",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-21 22-25 25-20 25-15"
     },
     {
       "matchId": 76641,
@@ -112,7 +113,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Taastrup Idrætscenter",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "25-22 19-25 21-25 16-25"
     },
     {
       "matchId": 76652,
@@ -122,7 +124,8 @@
       "away": "VLI.3",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "20-25 15-25 25-11 17-25"
     },
     {
       "matchId": 76618,
@@ -132,7 +135,8 @@
       "away": "Hillerød G&I",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "24-26 20-25 17-25"
     },
     {
       "matchId": 76620,
@@ -142,7 +146,8 @@
       "away": "KSV.4",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-15 25-21 24-26 15-25 10-15"
     },
     {
       "matchId": 76646,
@@ -152,7 +157,8 @@
       "away": "Glostrup IC",
       "venue": "Roskilde Gym.",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "21-25 21-25 21-25"
     },
     {
       "matchId": 76622,
@@ -162,7 +168,8 @@
       "away": "VLI.3",
       "venue": "Sophienborgskolen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "16-25 19-25 19-25"
     },
     {
       "matchId": 76619,
@@ -172,7 +179,8 @@
       "away": "VK Vestsjælland",
       "venue": "Nordregårdskolen",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "17-25 25-16 25-21 23-25 15-9"
     },
     {
       "matchId": 76613,
@@ -182,7 +190,8 @@
       "away": "KSV.4",
       "venue": "Roskilde Gym.",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "16-25 22-25 14-25"
     },
     {
       "matchId": 76614,
@@ -192,7 +201,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "17-25 14-25 25-27"
     },
     {
       "matchId": 76612,
@@ -202,7 +212,8 @@
       "away": "VK Vestsjælland",
       "venue": "Sophienborgskolen",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "19-25 25-21 25-18 25-22"
     },
     {
       "matchId": 76629,
@@ -212,7 +223,8 @@
       "away": "Roskilde VK",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-15 25-19 25-17"
     },
     {
       "matchId": 76643,
@@ -222,7 +234,8 @@
       "away": "Tårnfalkene",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-17 25-22 23-25 25-14"
     },
     {
       "matchId": 76615,
@@ -232,7 +245,8 @@
       "away": "Taastrup IK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "18-25 25-14 25-18 25-23"
     },
     {
       "matchId": 76627,
@@ -242,7 +256,8 @@
       "away": "Glostrup IC",
       "venue": "Korsørhallen",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "21-25 25-22 25-18 22-25 15-7"
     },
     {
       "matchId": 76610,
@@ -252,7 +267,8 @@
       "away": "VLI.3",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-23 25-13 25-9"
     },
     {
       "matchId": 76639,
@@ -262,7 +278,8 @@
       "away": "Taastrup IK",
       "venue": "Sophienborgskolen",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-20 25-19 15-25 26-24"
     },
     {
       "matchId": 76679,
@@ -272,7 +289,8 @@
       "away": "Roskilde VK",
       "venue": "Nordregårdskolen",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-15 19-25 20-25 25-11 11-15"
     },
     {
       "matchId": 76698,
@@ -282,7 +300,8 @@
       "away": "KSV.4",
       "venue": "Korsørhallen",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-19 25-21 25-16"
     },
     {
       "matchId": 76695,
@@ -292,7 +311,8 @@
       "away": "Taastrup IK",
       "venue": "Roskilde Gym.",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "23-25 18-25 15-25"
     },
     {
       "matchId": 76638,
@@ -302,7 +322,8 @@
       "away": "VLI.3",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-17 23-25 21-25 25-20 15-2"
     },
     {
       "matchId": 76626,
@@ -312,7 +333,8 @@
       "away": "Hillerød G&I",
       "venue": "Roskilde Gym.",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "19-25 18-25 20-25"
     },
     {
       "matchId": 76642,
@@ -322,7 +344,8 @@
       "away": "Hvidovre VK.2",
       "venue": "Korsørhallen",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "13-25 27-25 25-16 25-20"
     },
     {
       "matchId": 76654,
@@ -332,7 +355,8 @@
       "away": "Tårnfalkene",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "27-29 25-20 25-18 25-21"
     },
     {
       "matchId": 76632,
@@ -342,7 +366,8 @@
       "away": "VK Vestsjælland",
       "venue": "Taastrup Idrætscenter",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "25-23 23-25 17-25 18-25"
     },
     {
       "matchId": 76633,
@@ -352,7 +377,8 @@
       "away": "KSV.4",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "10-25 22-25 21-25"
     },
     {
       "matchId": 76621,
@@ -362,7 +388,8 @@
       "away": "Glostrup IC",
       "venue": "Taastrup Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-12 25-21 27-25"
     },
     {
       "matchId": 76645,
@@ -372,7 +399,8 @@
       "away": "Hillerød G&I",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-21 25-17 25-23"
     },
     {
       "matchId": 76624,
@@ -382,7 +410,8 @@
       "away": "Tårnfalkene",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-19 25-19 25-21"
     },
     {
       "matchId": 76617,
@@ -392,7 +421,8 @@
       "away": "Roskilde VK",
       "venue": "Korsørhallen",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-22 25-16 20-25 23-25 15-13"
     },
     {
       "matchId": 76628,

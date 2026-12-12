@@ -4,9 +4,12 @@
   "type": "module",
   "scripts": {
     "scrape": "node scraper.js",
-    "serve": "npx serve ."
+    "serve": "npx serve .",
+    "test": "node --test test/*.test.js",
+    "scrape:sheets": "node scraper.js --sheets"
   },
   "dependencies": {
-    "cheerio": "^1.0.0"
+    "cheerio": "^1.0.0",
+    "pdfjs-dist": "^6.5.438"
   }
 }

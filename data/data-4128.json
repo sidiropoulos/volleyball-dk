@@ -101,7 +101,8 @@
       "away": "Lyngby-Gladsaxe Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "21-25 25-23 26-24 19-25 15-17"
     },
     {
       "matchId": 76249,
@@ -111,7 +112,8 @@
       "away": "Lyngby-Gladsaxe Volley",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-20 25-19 22-25 25-17"
     },
     {
       "matchId": 76252,
@@ -121,7 +123,8 @@
       "away": "KSV.2",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-15 25-20 20-25 26-24"
     },
     {
       "matchId": 76251,
@@ -131,7 +134,8 @@
       "away": "VLI",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "23-25 25-16 18-25 15-25"
     },
     {
       "matchId": 76253,
@@ -141,7 +145,8 @@
       "away": "KSV",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "29-31 16-25 23-25"
     },
     {
       "matchId": 76255,
@@ -151,7 +156,8 @@
       "away": "KV 61",
       "venue": "Lyngehallen",
       "mapsUrl": "https://maps.google.com/maps?q=Idr%C3%A6tsvej%2014%2C%203540%20Lynge",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "25-20 17-25 19-25 22-25"
     },
     {
       "matchId": 76254,
@@ -161,7 +167,8 @@
       "away": "Amager Volley.2",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-21 25-21 18-25 25-22"
     },
     {
       "matchId": 76257,
@@ -171,7 +178,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-20 25-22 25-15"
     },
     {
       "matchId": 76256,
@@ -181,7 +189,8 @@
       "away": "Amager Volley",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "14-25 27-25 21-25 25-19 10-15"
     },
     {
       "matchId": 76283,
@@ -191,7 +200,8 @@
       "away": "Amager Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "26-24 25-15 25-20"
     },
     {
       "matchId": 76250,
@@ -201,7 +211,8 @@
       "away": "Lynge Uggeløse",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "25-22 28-30 21-25 21-25"
     },
     {
       "matchId": 76259,
@@ -211,7 +222,8 @@
       "away": "KSV.2",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "25-27 22-25 18-25"
     },
     {
       "matchId": 76263,
@@ -221,7 +233,8 @@
       "away": "VLI",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-21 22-25 23-25 25-18 15-13"
     },
     {
       "matchId": 76260,
@@ -231,7 +244,8 @@
       "away": "KSV",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "21-25 18-25 13-25"
     },
     {
       "matchId": 76262,
@@ -241,7 +255,8 @@
       "away": "Lynge Uggeløse",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "15-25 17-25 13-25"
     },
     {
       "matchId": 76265,
@@ -251,7 +266,8 @@
       "away": "Amager Volley.2",
       "venue": "Bülowsvejhallen",
       "mapsUrl": "https://maps.google.com/maps?q=B%C3%BClowsvej%2034%2C%201870%20Frederiksberg%20C",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-15 25-15 25-12"
     },
     {
       "matchId": 76268,
@@ -261,7 +277,8 @@
       "away": "KV 61",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-22 25-21 25-14"
     },
     {
       "matchId": 76267,
@@ -271,7 +288,8 @@
       "away": "Lyngby-Gladsaxe Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-23 25-18 25-23"
     },
     {
       "matchId": 76266,
@@ -281,7 +299,8 @@
       "away": "Farum VK 2",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-14 25-13 25-22"
     },
     {
       "matchId": 76272,
@@ -291,7 +310,8 @@
       "away": "KSV.2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "15-25 22-25 11-25"
     },
     {
       "matchId": 76269,
@@ -301,7 +321,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "23-25 15-25 21-25"
     },
     {
       "matchId": 76270,
@@ -311,7 +332,8 @@
       "away": "Farum VK 2",
       "venue": "Sundbyhal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-20 19-25 25-11 25-22"
     },
     {
       "matchId": 76273,
@@ -321,7 +343,8 @@
       "away": "KSV",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "19-25 21-25 13-25"
     },
     {
       "matchId": 76271,
@@ -331,7 +354,8 @@
       "away": "Lynge Uggeløse",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-20 25-20 25-19"
     },
     {
       "matchId": 76274,
@@ -341,7 +365,8 @@
       "away": "Amager Volley",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-15 18-25 25-13 23-25 7-15"
     },
     {
       "matchId": 76276,
@@ -351,7 +376,8 @@
       "away": "Lyngby-Gladsaxe Volley",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "17-25 22-25 23-25"
     },
     {
       "matchId": 76277,
@@ -361,7 +387,8 @@
       "away": "VLI",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-17 23-25 17-25 26-24 15-11"
     },
     {
       "matchId": 76278,
@@ -371,7 +398,8 @@
       "away": "Lynge Uggeløse",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-13 25-17 25-15"
     },
     {
       "matchId": 76258,
@@ -381,7 +409,8 @@
       "away": "Farum VK 2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-15 25-7 25-17"
     },
     {
       "matchId": 76275,
@@ -391,7 +420,8 @@
       "away": "Amager Volley.2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "28-26 24-26 25-16 25-19"
     },
     {
       "matchId": 76264,
@@ -401,7 +431,8 @@
       "away": "Amager Volley",
       "venue": "Lyngehallen",
       "mapsUrl": "https://maps.google.com/maps?q=Idr%C3%A6tsvej%2014%2C%203540%20Lynge",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "14-25 12-25 18-25"
     },
     {
       "matchId": 76280,
@@ -411,7 +442,8 @@
       "away": "VLI",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "17-25 25-16 21-25 19-25"
     },
     {
       "matchId": 76281,
@@ -421,7 +453,8 @@
       "away": "Gentofte Volley.2",
       "venue": "Lyngehallen",
       "mapsUrl": "https://maps.google.com/maps?q=Idr%C3%A6tsvej%2014%2C%203540%20Lynge",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "19-25 25-21 25-21 18-25 10-15"
     },
     {
       "matchId": 76279,
@@ -431,7 +464,8 @@
       "away": "KV 61",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-23 25-15 25-23"
     },
     {
       "matchId": 76287,

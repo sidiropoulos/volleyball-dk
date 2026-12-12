@@ -1,1 +1,11 @@
 node_modules/
+
+# The coaching tool is private: it is run locally and never published (the repo and its Pages site are public).
+rotations.html
+rotations-page.js
+lib/
+test/
+docs/
+data/sheets-*.json
+data/setters.json
+CLAUDE.md

@@ -101,7 +101,8 @@
       "away": "Pan Volley",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "1-2"
+      "score": "1-2",
+      "sets": "25-20 24-26 6-15"
     },
     {
       "matchId": 78033,
@@ -111,7 +112,8 @@
       "away": "Grøndal EV.2",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "15-25 20-25"
     },
     {
       "matchId": 78036,
@@ -121,7 +123,8 @@
       "away": "Farum-Holte.2",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-18 25-15"
     },
     {
       "matchId": 78034,
@@ -131,7 +134,8 @@
       "away": "Farum-Holte.2",
       "venue": "Sundbyhal 2",
       "mapsUrl": "https://maps.google.com/maps?q=Englandsvej%2061%2C%202300%20K%C3%B8benhavn%20S",
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "23-25 17-25"
     },
     {
       "matchId": 78037,
@@ -141,7 +145,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-15 25-18"
     },
     {
       "matchId": 78039,
@@ -151,7 +156,8 @@
       "away": "KSV.2",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "1-2"
+      "score": "1-2",
+      "sets": "21-25 25-19 12-15"
     },
     {
       "matchId": 78038,
@@ -161,7 +167,8 @@
       "away": "KSV.2",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "2-1"
+      "score": "2-1",
+      "sets": "25-22 22-25 15-11"
     },
     {
       "matchId": 78043,
@@ -171,7 +178,8 @@
       "away": "Helsingør VK",
       "venue": "DTU Hal 2",
       "mapsUrl": null,
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "14-25 15-25"
     },
     {
       "matchId": 78045,
@@ -181,7 +189,8 @@
       "away": "Pan Volley",
       "venue": "DTU Hal 2",
       "mapsUrl": null,
-      "score": "1-2"
+      "score": "1-2",
+      "sets": "16-25 25-22 14-16"
     },
     {
       "matchId": 78044,
@@ -191,7 +200,8 @@
       "away": "Pan Volley",
       "venue": "DTU Hal 2",
       "mapsUrl": null,
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-23 25-16"
     },
     {
       "matchId": 78049,
@@ -201,7 +211,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "22-25 18-25"
     },
     {
       "matchId": 78048,
@@ -211,7 +222,8 @@
       "away": "Farum-Holte.2",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": "2-1"
+      "score": "2-1",
+      "sets": "23-25 25-23 15-8"
     },
     {
       "matchId": 78050,
@@ -221,7 +233,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "25-27 22-25"
     },
     {
       "matchId": 78046,
@@ -231,7 +244,8 @@
       "away": "Enghave VK",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-22 27-25"
     },
     {
       "matchId": 78051,
@@ -241,7 +255,8 @@
       "away": "KSV.2",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "1-2"
+      "score": "1-2",
+      "sets": "25-23 24-26 11-15"
     },
     {
       "matchId": 78047,
@@ -251,7 +266,8 @@
       "away": "Farum-Holte.2",
       "venue": "Gl. Holtehal",
       "mapsUrl": null,
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "15-25 16-25"
     },
     {
       "matchId": 78052,
@@ -261,7 +277,8 @@
       "away": "KSV.2",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-19 28-26"
     },
     {
       "matchId": 78053,
@@ -271,7 +288,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "2-1"
+      "score": "2-1",
+      "sets": "23-25 25-23 15-11"
     },
     {
       "matchId": 78058,
@@ -281,7 +299,8 @@
       "away": "Pan Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "1-2"
+      "score": "1-2",
+      "sets": "25-22 21-25 6-15"
     },
     {
       "matchId": 78060,
@@ -301,7 +320,8 @@
       "away": "Pan Volley",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-18 25-14"
     },
     {
       "matchId": 78062,
@@ -321,7 +341,8 @@
       "away": "Helsingør VK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "0-2"
+      "score": "0-2",
+      "sets": "12-25 18-25"
     },
     {
       "matchId": 78055,
@@ -331,7 +352,8 @@
       "away": "Helsingør VK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-23 25-23"
     },
     {
       "matchId": 78061,
@@ -351,7 +373,8 @@
       "away": "Farum-Holte.2",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "1-2"
+      "score": "1-2",
+      "sets": "16-25 27-25 9-15"
     },
     {
       "matchId": 78057,
@@ -361,7 +384,8 @@
       "away": "Farum-Holte.2",
       "venue": "Hillerødgades Sportssal",
       "mapsUrl": null,
-      "score": "2-0"
+      "score": "2-0",
+      "sets": "25-20 25-12"
     },
     {
       "matchId": 78071,

@@ -92,7 +92,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-12 26-24 25-18"
     },
     {
       "matchId": 76141,
@@ -102,7 +103,8 @@
       "away": "KSV.3",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "25-22 19-25 16-25 18-25"
     },
     {
       "matchId": 76192,
@@ -112,7 +114,8 @@
       "away": "Lyngby-Gladsaxe WC",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-5 25-16 25-20"
     },
     {
       "matchId": 76143,
@@ -122,7 +125,8 @@
       "away": "DTU Volley",
       "venue": "Ny Rosenlundhal",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "28-26 22-25 22-25 23-25"
     },
     {
       "matchId": 76144,
@@ -132,7 +136,8 @@
       "away": "Lyngby-Gladsaxe WC",
       "venue": "Stadionhal 1",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "12-25 24-26 27-25 17-25"
     },
     {
       "matchId": 76146,
@@ -142,7 +147,8 @@
       "away": "Lyngby-Gladsaxe Volley.2",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-20 10-25 25-22 25-15"
     },
     {
       "matchId": 76147,
@@ -152,7 +158,8 @@
       "away": "Enghave VK",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-20 25-22 26-24"
     },
     {
       "matchId": 76149,
@@ -162,7 +169,8 @@
       "away": "Rosenlund Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "21-25 25-15 14-25 20-25"
     },
     {
       "matchId": 76153,
@@ -172,7 +180,8 @@
       "away": "DTU Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "18-25 18-25 19-25"
     },
     {
       "matchId": 76150,
@@ -182,7 +191,8 @@
       "away": "Brøndby VK Wildcard",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-10 25-12 25-9"
     },
     {
       "matchId": 76158,
@@ -192,7 +202,8 @@
       "away": "KSV.3",
       "venue": "Ny Rosenlundhal",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-23 25-12 25-16"
     },
     {
       "matchId": 76157,
@@ -202,7 +213,8 @@
       "away": "Lyngby-Gladsaxe Volley.2",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-21 19-25 25-19 25-16"
     },
     {
       "matchId": 76161,
@@ -212,7 +224,8 @@
       "away": "Brøndby VK Wildcard",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-10 25-15 25-15"
     },
     {
       "matchId": 76162,
@@ -222,7 +235,8 @@
       "away": "DTU Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "12-25 27-25 19-25 20-25"
     },
     {
       "matchId": 76160,
@@ -232,7 +246,8 @@
       "away": "Rosenlund Volley",
       "venue": "Bavnehøjhallen",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-20 20-25 16-25 25-18 11-15"
     },
     {
       "matchId": 76163,
@@ -242,7 +257,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-22 12-25 25-19 22-25 9-15"
     },
     {
       "matchId": 76142,
@@ -252,7 +268,8 @@
       "away": "Lyngby-Gladsaxe Volley.2",
       "venue": "Gladsaxe Idrætshal 2",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "11-25 25-19 23-25 9-25"
     },
     {
       "matchId": 76166,
@@ -262,7 +279,8 @@
       "away": "VLI.2",
       "venue": "Bülowsvejhallen",
       "mapsUrl": "https://maps.google.com/maps?q=B%C3%BClowsvej%2034%2C%201870%20Frederiksberg%20C",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "19-25 23-25 25-19 25-22 11-15"
     },
     {
       "matchId": 76164,
@@ -272,7 +290,8 @@
       "away": "DTU Volley",
       "venue": "Stadionhal 1",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "9-25 11-25 5-25"
     },
     {
       "matchId": 76167,
@@ -282,7 +301,8 @@
       "away": "Enghave VK",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "22-25 19-25 25-21 15-25"
     },
     {
       "matchId": 76170,
@@ -292,7 +312,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-15 25-22 25-14"
     },
     {
       "matchId": 76183,
@@ -302,7 +323,8 @@
       "away": "Enghave VK",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "25-10 25-13 25-27 22-25 17-15"
     },
     {
       "matchId": 76156,
@@ -312,7 +334,8 @@
       "away": "Lyngby-Gladsaxe WC",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-12 25-11 25-17"
     },
     {
       "matchId": 76173,
@@ -322,7 +345,8 @@
       "away": "Brøndby VK Wildcard",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "22-25 25-17 25-22 25-14"
     },
     {
       "matchId": 76172,
@@ -332,7 +356,8 @@
       "away": "VLI.2",
       "venue": "Buddingehallen",
       "mapsUrl": "https://maps.google.com/maps?q=Kildebakkeg%C3%A5rds%20Alle%20155%2C%202860%20S%C3%B8borg",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "14-25 20-25 14-25"
     },
     {
       "matchId": 76178,
@@ -342,7 +367,8 @@
       "away": "Frederiksberg Volley",
       "venue": "Ny Rosenlundhal",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-18 25-11 25-18"
     },
     {
       "matchId": 76176,
@@ -352,7 +378,8 @@
       "away": "KSV.3",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "16-25 16-25 22-25"
     },
     {
       "matchId": 76177,
@@ -362,7 +389,8 @@
       "away": "Enghave VK",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-16 25-20 19-25 19-25 9-15"
     },
     {
       "matchId": 76180,
@@ -372,7 +400,8 @@
       "away": "VLI.2",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "14-25 25-23 25-14 25-22"
     },
     {
       "matchId": 76182,
@@ -382,7 +411,8 @@
       "away": "Rosenlund Volley",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "13-25 22-25 14-25"
     },
     {
       "matchId": 76181,
@@ -392,7 +422,8 @@
       "away": "Brøndby VK Wildcard",
       "venue": "Engelsborghallen",
       "mapsUrl": "https://maps.google.com/maps?q=Engelsborgvej%2093%2C%202800%20Kgs.%20Lyngby",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-12 25-12 25-8"
     },
     {
       "matchId": 76184,

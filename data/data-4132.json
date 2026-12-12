@@ -93,7 +93,8 @@
       "away": "KSV.3",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "13-25 25-23 18-25 14-25"
     },
     {
       "matchId": 77592,
@@ -103,7 +104,8 @@
       "away": "VK Holbæk.2",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-21 25-20 25-22"
     },
     {
       "matchId": 77562,
@@ -113,7 +115,8 @@
       "away": "Kanalbyens IF",
       "venue": "Bjergmarkshallen",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "22-25 17-25 25-21 18-25"
     },
     {
       "matchId": 77606,
@@ -123,7 +126,8 @@
       "away": "KSV.3",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "27-25 20-25 22-25 13-25"
     },
     {
       "matchId": 77613,
@@ -143,7 +147,8 @@
       "away": "VLI.4",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-22 25-23 25-12"
     },
     {
       "matchId": 77578,
@@ -153,7 +158,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "21-25 29-27 13-25 25-12 15-13"
     },
     {
       "matchId": 77627,
@@ -163,7 +169,8 @@
       "away": "VK Holbæk.2",
       "venue": "Ishøj Idrætscenter",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "14-25 23-25 27-25 25-19 15-13"
     },
     {
       "matchId": 77591,
@@ -173,7 +180,8 @@
       "away": "KSV.3",
       "venue": "Ishøj Idrætscenter",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "17-25 25-23 18-25 15-25"
     },
     {
       "matchId": 77619,
@@ -183,7 +191,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "20-25 30-28 19-25 25-16 12-15"
     },
     {
       "matchId": 77567,
@@ -193,7 +202,8 @@
       "away": "VLI.4",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-20 25-22 13-25 25-18"
     },
     {
       "matchId": 77631,
@@ -203,7 +213,8 @@
       "away": "KSV.3",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "25-23 22-25 25-18 14-25 7-15"
     },
     {
       "matchId": 77634,
@@ -213,7 +224,8 @@
       "away": "Hvidovre VK.4",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "1-3"
+      "score": "1-3",
+      "sets": "21-25 18-25 28-26 17-25"
     },
     {
       "matchId": 77602,
@@ -223,7 +235,8 @@
       "away": "Glostrup IC.2",
       "venue": "Bjergmarkshallen",
       "mapsUrl": null,
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "13-25 23-25 24-26"
     },
     {
       "matchId": 77569,
@@ -233,7 +246,8 @@
       "away": "Hvidovre VK.4",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "19-25 23-25 15-25"
     },
     {
       "matchId": 77593,
@@ -243,7 +257,8 @@
       "away": "Hvidovre VK.4",
       "venue": "Kildeskovshal 1",
       "mapsUrl": "https://maps.google.com/maps?q=Adolphsvej%2025%2C%202820%20Gentofte",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "19-25 13-25 22-25"
     },
     {
       "matchId": 77575,
@@ -253,7 +268,8 @@
       "away": "Ishøj Volley.2",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "25-17 25-10 20-25 25-20"
     },
     {
       "matchId": 77556,
@@ -263,7 +279,8 @@
       "away": "KSV.3",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
-      "score": "3-2"
+      "score": "3-2",
+      "sets": "17-25 25-15 25-23 18-25 15-12"
     },
     {
       "matchId": 77554,
@@ -273,7 +290,8 @@
       "away": "Ishøj Volley.2",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-17 25-4 25-15"
     },
     {
       "matchId": 77642,
@@ -283,7 +301,8 @@
       "away": "VK Holbæk.2",
       "venue": "Idrætshuset",
       "mapsUrl": "https://maps.google.com/maps?q=Gunnar%20Nu%20Hansens%20Plads%207%2C%202100%20K%C3%B8benhavn%20%C3%98",
-      "score": "3-1"
+      "score": "3-1",
+      "sets": "22-25 25-15 25-15 25-18"
     },
     {
       "matchId": 77560,
@@ -293,7 +312,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": "0-3"
+      "score": "0-3",
+      "sets": "22-25 24-26 15-25"
     },
     {
       "matchId": 77570,
@@ -303,7 +323,8 @@
       "away": "Kanalbyens IF",
       "venue": "Hvissingehallen",
       "mapsUrl": null,
-      "score": "2-3"
+      "score": "2-3",
+      "sets": "17-25 25-21 25-19 16-25 14-16"
     },
     {
       "matchId": 77587,
@@ -313,7 +334,8 @@
       "away": "Gentofte Volley.4",
       "venue": "Bjergmarkshallen",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-23 25-23 25-18"
     },
     {
       "matchId": 77573,
@@ -323,7 +345,8 @@
       "away": "Glostrup IC.2",
       "venue": "Frihedens Idrætscenter",
       "mapsUrl": null,
-      "score": "3-0"
+      "score": "3-0",
+      "sets": "25-7 25-18 25-17"
     },
     {
       "matchId": 77640,
