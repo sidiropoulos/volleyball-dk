@@ -22,10 +22,10 @@ A fast, modern web viewer for Danish volleyball league standings and schedules, 
 - **Team panel** — tap a team for its home/away record, clean wins, deciding-set record and current streak; results and fixtures filter to that team
 - **Results with set scores** and **fixtures** with venue links, grouped by date
 - **The league in numbers** — home wins, clean results, deciding sets
-- **Danish / English**, **light / dark**, and the selected league and team kept in the URL so a link opens the same view
+- **English / Danish**, **two looks** (Clean and Arcade), a bottom bar for jumping between sections on a phone, and the selected league and team kept in the URL so a link opens the same view
 - Team logos, with automatic suffix matching (e.g. "KSV.3" reuses the KSV logo)
 
-The styles are in `assets/site.css`: a phone-first sports-app look with white cards, one orange accent and green/red form marks, in light and dark.
+The styles are in `assets/site.css`: two switchable looks built for a phone first. **Clean** is the default: white, one orange accent (KSV's colour), large type. **Arcade** is an 80s cabinet: pixel type, scanlines, a high-score table and a VS screen for the next match. Its fonts (Press Start 2P and VT323, both under the SIL Open Font License) are bundled in `assets/fonts/`. English is the default language; Danish is one tap away.
 
 ## Getting started
 

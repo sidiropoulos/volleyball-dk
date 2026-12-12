@@ -46,10 +46,16 @@ export function logoImg(name, cls = '') {
 // ---- language and theme (shared across both pages through localStorage) --------------
 const hash = new URLSearchParams(location.hash.slice(1));
 export const state = {
-  lang: hash.get('lang') || localStorage.getItem('lang') || 'da',
-  theme: hash.get('theme') || localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
+  lang: hash.get('lang') || localStorage.getItem('lang') || 'en',
+  theme: 'clean', // the skin: 'clean' (white, simple, the default) or 'arcade' (80s cabinet)
 };
+export const SKINS = ['clean', 'arcade'];
+// The analysis page is always clean: it is a working tool, and pixel type gets in the way of reading numbers.
+const skinLocked = /rotations/.test(location.pathname);
+{ const t = hash.get('theme') || localStorage.getItem('skin'); if (SKINS.includes(t) && !skinLocked) state.theme = t; }
 export const L = (da, en) => (state.lang === 'da' ? da : en);
+/** Picks the wording for the current skin: S(arcade, clean). */
+export const S = (arcade, clean) => (state.theme === 'arcade' ? arcade : clean);
 const MONTHS = { da: ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'], en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] };
 const DAYS = { da: ['søn', 'man', 'tir', 'ons', 'tor', 'fre', 'lør'], en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] };
 export const monthName = m => MONTHS[state.lang][m - 1];
@@ -62,12 +68,8 @@ export function longDate(iso) {
 export const shortDate = iso => (iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : '');
 export const today = () => new Date().toISOString().slice(0, 10);
 
-const MOON = '<path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>';
-const SUN = '<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8L6 18M18 6l1.8-1.8"/>';
 function applyTheme() {
-  document.documentElement.classList.toggle('dark', state.theme === 'dark');
-  const icon = document.getElementById('theme-icon');
-  if (icon) icon.innerHTML = state.theme === 'dark' ? SUN : MOON;
+  document.documentElement.dataset.skin = state.theme;
 }
 applyTheme(); // before first paint
 
@@ -94,11 +96,11 @@ export function mountChrome({ page, extraTools = '', onLang }) {
         ${hasAnalysis() || page === 'analysis' ? `<a href="rotations.html"${page === 'analysis' ? ' aria-current="page"' : ''}>${L('Analyse', 'Analysis')}</a>` : ''}
       </nav>
       <div class="tools">${extraTools}
-        <button class="tool" id="theme-toggle" title="${L('Lyst / mørkt', 'Light / dark')}"><svg id="theme-icon" viewBox="0 0 24 24"></svg></button>
+        ${skinLocked ? '' : `<button class="tool" id="theme-toggle" title="${L('Skift udseende', 'Switch look')}">${S('Clean', 'Arcade')}</button>`}
         <button class="tool" id="lang-toggle" title="${L('Switch to English', 'Skift til dansk')}">${state.lang === 'da' ? 'EN' : 'DA'}</button>
       </div>`;
     applyTheme();
-    document.getElementById('theme-toggle').onclick = () => { state.theme = state.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('theme', state.theme); applyTheme(); };
+    if (!skinLocked) document.getElementById('theme-toggle').onclick = () => { state.theme = S('clean', 'arcade'); localStorage.setItem('skin', state.theme); applyTheme(); draw(); onLang?.(); };
     document.getElementById('lang-toggle').onclick = () => { state.lang = state.lang === 'da' ? 'en' : 'da'; localStorage.setItem('lang', state.lang); draw(); onLang?.(); };
     bar.dispatchEvent(new CustomEvent('drawn'));
   };
@@ -128,4 +130,31 @@ export function toast(msg) {
   if (!t) return;
   t.textContent = msg; t.classList.add('on');
   setTimeout(() => t.classList.remove('on'), 2200);
+}
+
+/**
+ * Bottom bar for phones: jumps between the sections of the page and marks the one in view.
+ * items: [{ id: 'sec-table', label }] or [{ href, label }] for a link to the other page.
+ */
+export function tabbar(items) {
+  let bar = document.getElementById('tabbar');
+  if (!bar) {
+    bar = Object.assign(document.createElement('nav'), { id: 'tabbar', className: 'tabbar' });
+    document.body.append(bar);
+    let tick = false;
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(() => { tick = false; mark(); }); } }, { passive: true });
+  }
+  bar.innerHTML = items.map(i => (i.href
+    ? `<a href="${esc(i.href)}">${esc(i.label)}</a>`
+    : `<button type="button" data-goto="${esc(i.id)}">${esc(i.label)}</button>`)).join('');
+  for (const b of bar.querySelectorAll('[data-goto]')) b.onclick = () => document.getElementById(b.dataset.goto)?.scrollIntoView({ behavior: 'smooth' });
+  function mark() {
+    let on = null;
+    for (const b of document.querySelectorAll('#tabbar [data-goto]')) {
+      const el = document.getElementById(b.dataset.goto);
+      if (el && el.getBoundingClientRect().top < innerHeight * 0.45) on = b;
+    }
+    for (const b of document.querySelectorAll('#tabbar [data-goto]')) b.setAttribute('aria-current', b === on || (!on && b === document.querySelector('#tabbar [data-goto]')));
+  }
+  mark();
 }

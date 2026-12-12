@@ -1,5 +1,5 @@
 // Page logic for index.html: league table, results and fixtures.
-import { MY, SEASON, leagueById, L, state, esc, logoImg, mountChrome, leaguePicker, footer, longDate, shortDate, today, hasAnalysis, whenAnalysisKnown } from './assets/common.js';
+import { MY, SEASON, leagueById, L, state, esc, logoImg, mountChrome, leaguePicker, footer, longDate, shortDate, today, hasAnalysis, whenAnalysisKnown, S, tabbar } from './assets/common.js';
 
 const PREVIEW = 6; // matches shown in each list before "show all"
 
@@ -42,11 +42,9 @@ const setScores = f => (f.sets ? f.sets.split(' ').map(x => x.split('-').map(Num
 function applyStaticText() {
   const lg = leagueById(leagueId);
   document.title = `${lg.name[state.lang]} · ${L('Stilling', 'Standings')}`;
-  document.getElementById('eyebrow').textContent = `Volleyball Danmark · ${lg.region[state.lang]} · ${SEASON}`;
+  document.getElementById('eyebrow').textContent = S('Volley DK', 'Volleyball Danmark');
   document.getElementById('h1').textContent = lg.name[state.lang];
-  document.getElementById('lede').textContent = L(
-    'Stilling, resultater og kampprogram. Tryk på et hold for at følge det.',
-    'Standings, results and fixtures. Tap a team to follow it.');
+  document.getElementById('lede').textContent = `${lg.region[state.lang]} · ${L('Sæson', 'Season')} ${SEASON}`;
   leaguePicker(document.getElementById('leagues'), leagueId, selectLeague);
 }
 function writeHash() {
@@ -87,10 +85,45 @@ async function load() {
 
 function render() {
   if (!data) return;
-  document.getElementById('out').innerHTML = standingsHtml() + teamHtml() + listHtml('results') + listHtml('fixtures') + figuresHtml();
+  document.getElementById('out').innerHTML = nextHtml() + standingsHtml() + teamHtml() + listHtml('results') + listHtml('fixtures') + figuresHtml();
   wire();
+  tabbar([
+    { id: 'sec-table', label: L('Stilling', 'Table') },
+    ...(played().length ? [{ id: 'sec-results', label: L('Resultater', 'Results') }] : []),
+    { id: 'sec-fixtures', label: L('Kampe', 'Fixtures') },
+    ...(hasAnalysis() ? [{ href: `rotations.html#l=${leagueId}${team ? '&t=' + encodeURIComponent(team) : ''}`, label: L('Analyse', 'Analysis') }] : []),
+  ]);
   writeHash();
   footer(document.getElementById('footer'), leagueId, data.updatedAt);
+}
+
+// Section headings: plain in the clean skin, cabinet talk in the arcade skin.
+const TITLES = {
+  table: () => [L('High scores', 'High scores'), L('Stilling', 'Table')],
+  team: () => [L('Vælg spiller', 'Player select'), L('Valgt hold', 'Selected team')],
+  results: () => [L('Seneste kampe', 'Last games'), L('Resultater', 'Results')],
+  fixtures: () => [L('Næste kampe', 'Next games'), L('Kommende kampe', 'Fixtures')],
+  figs: () => [L('Bonusbane', 'Bonus stage'), L('Ligaen i tal', 'The league in numbers')],
+};
+function heading(kind) {
+  return S(...TITLES[kind]());
+}
+const rank = n => S(state.lang === 'da' ? `${n}.` : `${n}${n % 10 === 1 && n !== 11 ? 'ST' : n % 10 === 2 && n !== 12 ? 'ND' : n % 10 === 3 && n !== 13 ? 'RD' : 'TH'}`, `${n}`);
+
+/** The next match of the followed team (or of the league): a "VS" screen in the arcade skin, a plain card otherwise. */
+function nextHtml() {
+  const who = team || (data.teams.some(t => isMine(t.name)) ? MY.team : null);
+  const n = upcoming().find(f => f.date >= today() && (!who || involves(f, who)));
+  if (!n) return '';
+  const maps = n.mapsUrl || `https://maps.google.com/maps?q=${encodeURIComponent(n.venue || '')}`;
+  const live = n.matchId && n.date === today();
+  const side = name => `<button data-team="${esc(name)}">${logoImg(name)}<span>${esc(name)}</span></button>`;
+  return `<section id="sec-next"><div class="vs">
+    <div class="k">${n.date === today() ? L('I dag', 'Today') : L('Næste kamp', 'Next match')} · ${longDate(n.date)}${S(' · ' + esc(n.time || ''), '')}</div>
+    <div class="m">${side(n.home)}<i>${S('VS', esc(n.time || '–'))}</i>${side(n.away)}</div>
+    ${n.venue ? `<div class="w"><a href="${esc(maps)}" target="_blank" rel="noopener">${esc(n.venue)}</a></div>` : ''}
+    ${live ? `<a class="start" href="https://kampskema.volleyball.dk/Tablet?matchId=${encodeURIComponent(n.matchId)}&sideSwitch=False" target="_blank" rel="noopener">▶ ${L('Livescore', 'Live score')}</a>` : S(`<div class="start">▶ ${L('Gør klar', 'Get ready')}</div>`, '')}
+  </div></section>`;
 }
 
 function formHtml(rec) {
@@ -109,17 +142,17 @@ function standingsHtml() {
     const ratio = Number.isFinite(sw) && Number.isFinite(sl) ? (sl ? num(sw / sl, 2) : sw ? '∞' : '–') : '–';
     const opp = n ? (n.home === t.name ? n.away : n.home) : null;
     return `<tr data-team="${esc(t.name)}" class="${team === t.name ? 'sel' : isMine(t.name) ? 'me' : ''}" tabindex="0">
-      <td class="pos">${t.pos}</td>
+      <td class="pos">${rank(+t.pos)}</td>
       <td class="l"><div class="tm">${logoImg(t.name)}<span class="team-btn">${esc(t.name)}</span></div></td>
       <td>${t.k}</td><td>${t.v}</td><td>${t.t}</td>
       <td class="hide-xs">${esc(t.sets)}</td><td class="hide-sm">${ratio}</td>
       <td class="c">${formHtml(rec)}</td>
       <td class="l hide-sm">${n ? `<span class="nxt" title="${esc(opp)}">${logoImg(opp, 'sm')}${shortDate(n.date)} ${n.home === t.name ? L('H', 'H') : L('U', 'A')}</span>` : '<span class="muted">–</span>'}</td>
-      <td class="pts">${t.pts}</td></tr>`;
+      <td class="pts">${S(String(t.pts).padStart(3, '0'), t.pts)}</td></tr>`;
   }).join('');
   const done = played().length, total = data.fixtures.length;
   return `<section id="sec-table">
-    <header class="ghead"><h2>${L('Stilling', 'Standings')}</h2><p>${started ? `${done} ${L('af', 'of')} ${total} ${L('kampe spillet', 'matches played')}` : L('Sæsonen er ikke begyndt endnu', 'The season has not started yet')}</p></header>
+    <header class="ghead"><h2>${heading('table')}</h2><p>${started ? `${done} ${L('af', 'of')} ${total} ${L('kampe spillet', 'matches played')}` : L('Sæsonen er ikke begyndt endnu', 'The season has not started yet')}</p></header>
     <div class="card"><div class="tbl-wrap"><table class="league"><thead><tr>
       <th class="l">#</th><th class="l">${L('Hold', 'Team')}</th>
       <th title="${L('Kampe', 'Played')}">${L('K', 'P')}</th><th title="${L('Vundet', 'Won')}">${L('V', 'W')}</th><th title="${L('Tabt', 'Lost')}">${L('T', 'L')}</th>
@@ -140,7 +173,7 @@ function teamHtml() {
   const st = streak(rec);
   const split = (v, label) => `<div><b>${v}</b><span>${label}</span></div>`;
   return `<section id="sec-team">
-    <header class="ghead"><h2>${L('Valgt hold', 'Selected team')}</h2></header>
+    <header class="ghead"><h2>${heading('team')}</h2></header>
     <div class="team-panel">
       <div class="team-head">${logoImg(team, 'lg')}
         <div><h3>${esc(team)}</h3><p>${L('Nr.', 'No.')} ${t.pos} · ${t.pts} ${L('point', 'points')} · ${t.k} ${L('kampe', 'matches')}</p></div>
@@ -167,22 +200,24 @@ function fixtureRow(f) {
       ${sets ? `<span class="pp">${sets.map(x => `<i class="${x[i] > x[1 - i] ? 'w' : ''}">${x[i]}</i>`).join('')}</span>` : ''}
       ${s ? `<b class="tot">${s[i]}</b>` : ''}</div>`;
   };
+  return `<div class="fx${s ? '' : ' next'}">
+    ${s ? '' : `<span class="time">${esc(f.time || '')}</span>`}
+    <div class="teams">${line(f.home, 0)}${line(f.away, 1)}</div>
+    <div class="meta">${matchLinks(f, s)}</div>
+  </div>`;
+}
+
+function matchLinks(f, s) {
   const maps = f.mapsUrl || `https://maps.google.com/maps?q=${encodeURIComponent(f.venue || '')}`;
   const links = [];
   if (f.venue) links.push(`<a href="${esc(maps)}" target="_blank" rel="noopener">${esc(f.venue)}</a>`);
   if (s && f.sets && hasAnalysis()) links.push(`<a href="rotations.html#l=${leagueId}&t=${encodeURIComponent(team && involves(f, team) ? team : f.home)}&m=${f.matchId}">${L('Sætforløb', 'Set flow')} →</a>`);
   else if (!s && f.matchId && f.date <= today()) links.push(`<a href="https://kampskema.volleyball.dk/Tablet?matchId=${encodeURIComponent(f.matchId)}&sideSwitch=False" target="_blank" rel="noopener">${L('Livescore', 'Live score')} ↗</a>`);
-  return `<div class="fx${s ? '' : ' next'}">
-    ${s ? '' : `<span class="time">${esc(f.time || '')}</span>`}
-    <div class="teams">${line(f.home, 0)}${line(f.away, 1)}</div>
-    <div class="meta">${links.join('<span>·</span>')}</div>
-  </div>`;
+  return links.join('<span>·</span>');
 }
-
 function listHtml(kind) {
   let list = kind === 'results' ? played() : upcoming();
   if (team) list = list.filter(f => involves(f, team));
-  const title = kind === 'results' ? L('Resultater', 'Results') : L('Kommende kampe', 'Fixtures');
   const total = list.length;
   if (!total && kind === 'results' && !played().length) return '';
   const shown = showAll[kind] ? list : list.slice(0, PREVIEW);
@@ -197,7 +232,7 @@ function listHtml(kind) {
   }
   if (day) html += '</div>';
   return `<section id="sec-${kind}">
-    <header class="ghead"><h2>${title}</h2><p>${team ? esc(team) + ' · ' : ''}${total} ${L('kampe', 'matches')}</p></header>
+    <header class="ghead"><h2>${heading(kind)}</h2><p>${team ? esc(team) + ' · ' : ''}${total} ${L('kampe', 'matches')}</p></header>
     ${total ? html : `<p class="empty">${L('Ingen kampe.', 'No matches.')}</p>`}
     ${total > PREVIEW ? `<button class="go ghost more-btn" data-more="${kind}">${showAll[kind] ? L('Vis færre', 'Show fewer') : L(`Vis alle ${total}`, `Show all ${total}`)}</button>` : ''}
   </section>`;
@@ -212,7 +247,7 @@ function figuresHtml() {
   const clean = p.filter(f => Math.min(...setsOf(f)) === 0).length;
   const fig = (v, label, note = '') => `<div class="fig"><b>${v}</b><span>${label}</span>${note ? `<small>${note}</small>` : ''}</div>`;
   return `<section id="sec-figs">
-    <header class="ghead"><h2>${L('Ligaen i tal', 'The league in numbers')}</h2><p>${p.length} ${L('spillede kampe', 'matches played')}</p></header>
+    <header class="ghead"><h2>${heading('figs')}</h2><p>${p.length} ${L('spillede kampe', 'matches played')}</p></header>
     <div class="figs">
       ${fig(pct(homeWins / p.length), L('Hjemmesejre', 'Home wins'), `${homeWins} ${L('af', 'of')} ${p.length}`)}
       ${fig(pct(clean / p.length), L(`Afgjort ${best}–0`, `Decided ${best}–0`), `${clean} ${L('kampe', 'matches')}`)}

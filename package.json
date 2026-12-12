@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "scrape": "node scraper.js",
-    "serve": "npx serve .",
+    "serve": "npx serve -l tcp://127.0.0.1:3000 .",
     "test": "node --test test/*.test.js",
     "scrape:sheets": "node scraper.js --sheets"
   },
