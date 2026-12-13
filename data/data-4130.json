@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T01:30:55.480Z",
+  "updatedAt": "2026-12-13T19:55:48.611Z",
   "teams": [
     {
       "pos": 1,
       "name": "Gentofte Volley.3",
-      "k": 7,
-      "v": 5,
+      "k": 8,
+      "v": 6,
       "t": 2,
-      "sets": "18-9",
-      "pts": 16
+      "sets": "21-9",
+      "pts": 19
     },
     {
       "pos": 2,
@@ -21,39 +21,39 @@
     },
     {
       "pos": 3,
-      "name": "KSV.2",
-      "k": 7,
+      "name": "B1960",
+      "k": 8,
       "v": 4,
-      "t": 3,
-      "sets": "14-11",
-      "pts": 13
+      "t": 4,
+      "sets": "18-14",
+      "pts": 14
     },
     {
       "pos": 4,
-      "name": "B1960",
-      "k": 7,
-      "v": 3,
+      "name": "KSV.2",
+      "k": 8,
+      "v": 4,
       "t": 4,
-      "sets": "15-12",
-      "pts": 11
+      "sets": "14-14",
+      "pts": 13
     },
     {
       "pos": 5,
+      "name": "Grøndal EV",
+      "k": 7,
+      "v": 3,
+      "t": 4,
+      "sets": "14-14",
+      "pts": 11
+    },
+    {
+      "pos": 6,
       "name": "Aarby Volley",
       "k": 7,
       "v": 3,
       "t": 4,
       "sets": "13-15",
       "pts": 11
-    },
-    {
-      "pos": 6,
-      "name": "Grøndal EV",
-      "k": 6,
-      "v": 3,
-      "t": 3,
-      "sets": "12-11",
-      "pts": 10
     },
     {
       "pos": 7,
@@ -437,7 +437,7 @@
       "away": "Gentofte Volley.3",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 77404,
@@ -447,7 +447,7 @@
       "away": "Grøndal EV",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": null
+      "score": "3-2"
     },
     {
       "matchId": 77374,

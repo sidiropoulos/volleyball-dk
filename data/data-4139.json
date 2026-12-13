@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:30:54.965Z",
+  "updatedAt": "2026-12-13T19:55:47.921Z",
   "teams": [
     {
       "pos": 1,
@@ -22,11 +22,11 @@
     {
       "pos": 3,
       "name": "Farum VK.3",
-      "k": 7,
-      "v": 5,
+      "k": 8,
+      "v": 6,
       "t": 2,
-      "sets": "17-11",
-      "pts": 15
+      "sets": "20-11",
+      "pts": 18
     },
     {
       "pos": 4,
@@ -40,46 +40,46 @@
     {
       "pos": 5,
       "name": "Frederiksberg Volley.4",
-      "k": 6,
-      "v": 3,
+      "k": 7,
+      "v": 4,
       "t": 3,
-      "sets": "9-10",
-      "pts": 9
+      "sets": "12-10",
+      "pts": 12
     },
     {
       "pos": 6,
       "name": "Glostrup IC.2",
-      "k": 7,
+      "k": 8,
       "v": 2,
-      "t": 5,
-      "sets": "11-17",
+      "t": 6,
+      "sets": "11-20",
       "pts": 8
     },
     {
       "pos": 7,
-      "name": "KSV.5",
-      "k": 7,
+      "name": "Gentofte Volley.4",
+      "k": 8,
       "v": 2,
-      "t": 5,
-      "sets": "10-16",
-      "pts": 7
+      "t": 6,
+      "sets": "10-19",
+      "pts": 8
     },
     {
       "pos": 8,
-      "name": "Gentofte Volley.4",
-      "k": 7,
-      "v": 1,
+      "name": "KSV.5",
+      "k": 8,
+      "v": 2,
       "t": 6,
-      "sets": "7-19",
-      "pts": 5
+      "sets": "10-19",
+      "pts": 7
     },
     {
       "pos": 9,
       "name": "VLI.4",
-      "k": 7,
+      "k": 8,
       "v": 0,
-      "t": 7,
-      "sets": "4-21",
+      "t": 8,
+      "sets": "4-24",
       "pts": 1
     }
   ],
@@ -439,7 +439,7 @@
       "away": "Glostrup IC.2",
       "venue": "Ny Holtehal",
       "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": null
+      "score": "3-0"
     },
     {
       "matchId": 77690,
@@ -449,7 +449,7 @@
       "away": "Frederiksberg Volley.4",
       "venue": "Kedelhallen",
       "mapsUrl": "https://maps.google.com/maps?q=Nyelandsvej%2075%2C%202000%20Frederiksberg",
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 77687,
@@ -459,7 +459,7 @@
       "away": "Gentofte Volley.4",
       "venue": "Nørrebrohallen",
       "mapsUrl": null,
-      "score": null
+      "score": "0-3"
     },
     {
       "matchId": 77676,
