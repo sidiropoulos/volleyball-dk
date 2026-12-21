@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:13:43.200Z",
+  "updatedAt": "2026-12-21T12:57:11.327Z",
   "teams": [
     {
       "pos": 1,
@@ -431,7 +431,7 @@
     {
       "matchId": 77611,
       "date": "2027-01-17",
-      "time": "16:00",
+      "time": "17:00",
       "home": "Ishøj Volley.2",
       "away": "Kanalbyens IF",
       "venue": "Ishøj Idrætscenter",
@@ -461,7 +461,7 @@
     {
       "matchId": 77620,
       "date": "2027-01-24",
-      "time": "14:00",
+      "time": "17:00",
       "home": "Ishøj Volley.2",
       "away": "VLI.4",
       "venue": "Ishøj Idrætscenter",
@@ -491,7 +491,7 @@
     {
       "matchId": 77568,
       "date": "2027-01-31",
-      "time": "14:00",
+      "time": "15:00",
       "home": "Ishøj Volley.2",
       "away": "Gentofte Volley.4",
       "venue": "Ishøj Idrætscenter",
