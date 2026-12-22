@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:57:10.521Z",
+  "updatedAt": "2026-12-22T12:40:34.712Z",
   "teams": [
     {
       "pos": 1,
@@ -532,16 +532,6 @@
       "score": null
     },
     {
-      "matchId": 77706,
-      "date": "2027-01-23",
-      "time": "13:30",
-      "home": "Farum VK.3",
-      "away": "Gentofte Volley.4",
-      "venue": "Ny Holtehal",
-      "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
-      "score": null
-    },
-    {
       "matchId": 77705,
       "date": "2027-01-23",
       "time": "14:00",
@@ -549,6 +539,16 @@
       "away": "Glostrup IC.2",
       "venue": "Sluseholmen Skole",
       "mapsUrl": null,
+      "score": null
+    },
+    {
+      "matchId": 77706,
+      "date": "2027-01-23",
+      "time": "18:30",
+      "home": "Farum VK.3",
+      "away": "Gentofte Volley.4",
+      "venue": "Ny Holtehal",
+      "mapsUrl": "https://maps.google.com/maps?q=Kongevejen%20464%2C%202840%20Holte",
       "score": null
     },
     {
